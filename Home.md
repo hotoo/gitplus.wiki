@@ -1,2 +1,2 @@
-* [Is it possible to clone git config from remote location?__](http://stackoverflow.com/questions/6547933/is-it-possible-to-clone-git-config-from-remote-location)  
-* [Is it possible to override git command by git alias?__](http://stackoverflow.com/questions/3538774/is-it-possible-to-override-git-command-by-git-alias)
+* [Is it possible to clone git config from remote location?](http://stackoverflow.com/questions/6547933/is-it-possible-to-clone-git-config-from-remote-location)  
+* [Is it possible to override git command by git alias?](http://stackoverflow.com/questions/3538774/is-it-possible-to-override-git-command-by-git-alias)
