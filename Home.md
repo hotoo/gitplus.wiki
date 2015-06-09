@@ -1,6 +1,9 @@
 ## Useful .gitplusrc
 
 ```
+pre-commit:
+  '*':
+    - jshint .
 post-add:
   '*':
     - git status
