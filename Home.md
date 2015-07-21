@@ -1,10 +1,17 @@
 ## Useful .gitplusrc
 
 ```
+post-clone:
+  gitlab.company.com:
+    - git config user.name nick
+    - git config user.email nick.name@company.com
 pre-commit:
   '*':
     - jshint .
 post-add:
+  '*':
+    - git status
+post-reset:
   '*':
     - git status
 ```
