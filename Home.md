@@ -14,6 +14,9 @@ post-add:
 post-reset:
   '*':
     - git status
+post-mv:
+  '*':
+    - git status
 ```
 
 ## Reference
