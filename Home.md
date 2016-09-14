@@ -1,7 +1,12 @@
 ## Useful .gitplusrc
 
 ```
+post-init:
+  '*':
+    - git config core.ignorecase false
 post-clone:
+  '*':
+    - git config core.ignorecase false
   gitlab.company.com:
     - git config user.name nick
     - git config user.email nick.name@company.com
